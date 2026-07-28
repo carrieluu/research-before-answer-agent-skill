@@ -1,0 +1,4 @@
+interface:
+  display_name: "全网检索后回答"
+  short_description: "Search the web first and answer with grounded evidence"
+  default_prompt: "Use $research-before-answer to research verified real-world practices before answering my question."
